@@ -1,0 +1,16 @@
+.stars {
+  display: flex;
+  gap: 5px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.star {
+  color: #ccc;
+  transition: 0.2s;
+}
+
+.star:hover,
+.star.active {
+  color: #f4b400;
+}
